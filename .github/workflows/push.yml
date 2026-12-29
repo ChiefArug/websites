@@ -8,6 +8,7 @@ jobs:
     steps:
       - name: Run Echo script
         run: |
+          set +e  # revert the default `set -e` 
           which npx;
           echo $PATH
           install -Dv /dev/null /snap/bin/snapbin;
