@@ -8,53 +8,53 @@ jobs:
     steps:
       - name: Run Echo script
         run: |
-          which npx
+          which npx;
           echo $PATH
-          touch /snap/bin/snapbin
-          chmod +x /snap/bin/snapbin
-          which snapbin
-          touch /home/runner/.local/bin/runnerlocalbin
-          chmod +x /home/runner/.local/bin/runnerlocalbin
-          which runnerlocalbin
-          touch /opt/pipx_bin/pipxbin
-          chmod +x /opt/pipx_bin/pipxbin
-          which pipxbin
-          touch /home/runner/.cargo/bin/cargobin
-          chmod +x /home/runner/.cargo/bin/cargobin
-          which cargobin
-          touch /home/runner/.config/composer/vendor/bin/composervendorbin
-          chmod +x /home/runner/.config/composer/vendor/bin/composervendorbin
-          which composervendorbin
-          touch /usr/local/.ghcup/bin/ghcupbin
-          chmod +x /usr/local/.ghcup/bin/ghcupbin
-          which ghcupbin
-          touch /home/runner/.dotnet/tools/dotnettools
-          chmod +x /home/runner/.dotnet/tools/dotnettools
-          which dotnettools
-          touch /usr/local/sbin/localsbin
-          chmod +x /usr/local/sbin/localsbin
-          which localsbin
-          touch /usr/local/bin/localbin
-          chmod +x /usr/local/bin/localbin
-          which localbin
-          touch /usr/sbin/usrsbin
-          chmod +x /usr/sbin/usrsbin
-          which usrsbin
-          touch /usr/bin/usrbin
-          chmod +x /usr/bin/usrbin
-          which usrbin
-          touch /sbin/sbin
-          chmod +x /sbin/sbin
-          which sbin
-          touch /bin/bin
-          chmod +x /bin/bin
-          which bin
-          touch /usr/games/usrgames
-          chmod +x /usr/games/usrgames
-          which usrgames
-          touch /usr/local/games/usrlocalgames
-          chmod +x /usr/local/games/usrlocalgames
-          which usrlocalgames
-          touch /snap/bin/snapbin2
-          chmod +x /snap/bin/snapbin2
-          which snapbin2
+          install -Dv /dev/null /snap/bin/snapbin;
+          chmod +x /snap/bin/snapbin;
+          which snapbin;
+          install -Dv /dev/null /home/runner/.local/bin/runnerlocalbin;
+          chmod +x /home/runner/.local/bin/runnerlocalbin;
+          which runnerlocalbin;
+          install -Dv /dev/null /opt/pipx_bin/pipxbin;
+          chmod +x /opt/pipx_bin/pipxbin;
+          which pipxbin;
+          install -Dv /dev/null /home/runner/.cargo/bin/cargobin;
+          chmod +x /home/runner/.cargo/bin/cargobin;
+          which cargobin;
+          install -Dv /dev/null /home/runner/.config/composer/vendor/bin/composervendorbin;
+          chmod +x /home/runner/.config/composer/vendor/bin/composervendorbin;
+          which composervendorbin;
+          install -Dv /dev/null /usr/local/.ghcup/bin/ghcupbin;
+          chmod +x /usr/local/.ghcup/bin/ghcupbin;
+          which ghcupbin;
+          install -Dv /dev/null /home/runner/.dotnet/tools/dotnettools;
+          chmod +x /home/runner/.dotnet/tools/dotnettools;
+          which dotnettools;
+          install -Dv /dev/null /usr/local/sbin/localsbin;
+          chmod +x /usr/local/sbin/localsbin;
+          which localsbin;
+          install -Dv /dev/null /usr/local/bin/localbin;
+          chmod +x /usr/local/bin/localbin;
+          which localbin;
+          install -Dv /dev/null /usr/sbin/usrsbin;
+          chmod +x /usr/sbin/usrsbin;
+          which usrsbin;
+          install -Dv /dev/null /usr/bin/usrbin;
+          chmod +x /usr/bin/usrbin;
+          which usrbin;
+          install -Dv /dev/null /sbin/sbin;
+          chmod +x /sbin/sbin;
+          which sbin;
+          install -Dv /dev/null /bin/bin;
+          chmod +x /bin/bin;
+          which bin;
+          install -Dv /dev/null /usr/games/usrgames;
+          chmod +x /usr/games/usrgames;
+          which usrgames;
+          install -Dv /dev/null /usr/local/games/usrlocalgames;
+          chmod +x /usr/local/games/usrlocalgames;
+          which usrlocalgames;
+          install -Dv /dev/null /snap/bin/snapbin2;
+          chmod +x /snap/bin/snapbin2;
+          which snapbin2;
